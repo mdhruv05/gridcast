@@ -6,9 +6,9 @@ NESO runs Great Britain's electricity system and publishes a demand forecast eve
 
 NESO won, and it wasn't close: its average error was 3.03%. My best model, LightGBM, got to 5.65%.
 
-Live page: (add Streamlit link)
+Live page: https://gridcast-forecasting.streamlit.app/
 
-(add screenshot)
+![LightGBM forecast against NESO and actual demand](screenshot.png)
 
 ## Results
 
